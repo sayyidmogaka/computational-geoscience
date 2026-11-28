@@ -1,0 +1,89 @@
+{
+  "detection_scores": {
+    "own Hessian": {
+      "precision": 0.8375174337517434,
+      "recall": 0.990166737922189,
+      "f1": 0.9074674040333864
+    },
+    "Frangi": {
+      "precision": 1.0,
+      "recall": 0.8623343309106456,
+      "f1": 0.9260789715335169
+    },
+    "Sato": {
+      "precision": 0.07991163945252898,
+      "recall": 0.9923044035912784,
+      "f1": 0.1479117426779693
+    }
+  },
+  "n_branches_detected": 63,
+  "n_true_fractures": 14,
+  "aperture_px": {
+    "mask_width_median": 4.0,
+    "missing_attenuation_median": 2.0972490310668945,
+    "truth_area_over_length": 1.7704058728667587,
+    "truth_nominal_median": 1.8580337385335353
+  },
+  "topology_detected": {
+    "I": 55,
+    "Y": 5,
+    "X": 2,
+    "branches": 39.0,
+    "connections_per_branch": 0.5897435897435898
+  },
+  "topology_truth": {
+    "I": 28,
+    "Y": 3,
+    "X": 1,
+    "branches": 20.5,
+    "connections_per_branch": 0.6341463414634146
+  },
+  "intensity_detected": {
+    "P21": 0.013582853276482202,
+    "P20": 0.000240325927734375,
+    "P10_horizontal": 0.008740234375,
+    "P10_vertical": 0.008056640625
+  },
+  "intensity_truth": {
+    "P21": 0.010980361940478063,
+    "P10_horizontal": 0.0072265625,
+    "P10_vertical": 0.00673828125
+  },
+  "image_connectivity_truth": {
+    "spans_left_right": false,
+    "spans_top_bottom": false
+  },
+  "image_connectivity": {
+    "n_clusters": 23,
+    "largest_cluster_fraction": 0.46129707112970714,
+    "spans_left_right": false,
+    "spans_top_bottom": false
+  },
+  "percolation_pc": {
+    "isotropic, constant l": 5.636363636363636,
+    "isotropic, constant l (L/l = 20)": 5.668449197860962,
+    "two orthogonal sets (0\u00b0, 90\u00b0)": 5.99090909090909,
+    "one sub-parallel set (\u2225 flow)": NaN
+  },
+  "powerlaw_same_P21": {
+    "2.0": {
+      "P_percolation": 0.8333333333333334,
+      "largest_cluster": 0.47288474259015306,
+      "p_dimensionless": 10.082027651431307,
+      "n_fractures": 493.1333333333333
+    },
+    "2.5": {
+      "P_percolation": 0.23333333333333334,
+      "largest_cluster": 0.16099473871021386,
+      "p_dimensionless": 5.51152030379031,
+      "n_fractures": 779.4666666666667
+    },
+    "3.5": {
+      "P_percolation": 0.0,
+      "largest_cluster": 0.021549803114475425,
+      "p_dimensionless": 2.0851504985915716,
+      "n_fractures": 1204.0333333333333
+    }
+  },
+  "runtime_s": 114.0878312587738
+}

@@ -1,0 +1,16 @@
+name: compgeo
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - scikit-image
+  - matplotlib
+  - networkx
+  - pytest
+  - pip
+  - pip:
+      - opencv-python-headless
+      - scikit-fmm
+      - porespy
+      - -e .

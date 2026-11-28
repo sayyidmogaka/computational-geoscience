@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data: never commit raw data; keep each project's data/README.md
+projects/*/data/*
+!projects/*/data/README.md
+*.raw
+*.mhd
+*.tif
+*.tiff
+*.segy
+*.sgy
+*.las
+*.h5
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Personal guidance and working notes (retain locally)
+/.local-notes/
+/notes/
+/ROADMAP.md
+/HOW_TO_READ_THE_CODE.md
+/SETUP_GIT.md
+/docs/BLOG_TEMPLATE.md
+/projects/*/BLOG.md
+/projects/*/CODE_WALKTHROUGH.md
+/.cursor/
+
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+credentials.json
+client_secret*.json
+service-account*.json
+service_account*.json
+kaggle.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Additional local environments, caches, and logs
+.venv-*/
+env/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.log
+logs/
+/local/
+
+# Large arrays, downloaded archives, and training artifacts
+*.npy
+*.npz
+*.hdf5
+*.hdf
+*.nc
+*.zarr/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+projects/*/outputs/
+projects/*/checkpoints/
+projects/*/models/
+
+# Keep the small published results.json and figures linked from the write-ups.

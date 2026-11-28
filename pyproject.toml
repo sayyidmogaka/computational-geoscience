@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compgeo"
+version = "0.1.0"
+description = "Geophysical image & signal processing: digital rock physics, fracture networks, and more"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sayyid Nyangwara Mogaka" }]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "scikit-image>=0.22",
+  "matplotlib>=3.7",
+  "networkx>=3.0",
+  "opencv-python-headless>=4.8",
+  "scikit-fmm>=2023.4",
+  "porespy>=2.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+markers = ["slow: Monte Carlo tests (deselect with -m 'not slow')"]
