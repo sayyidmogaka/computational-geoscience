@@ -1,6 +1,6 @@
 """Validation tests: every algorithm against a case with a known answer.
 
-These are not just software tests — each one is a small scientific check.
+These are not just software tests - each one is a small scientific check.
 Read them as "what must be true if the method is correct".
 """
 import numpy as np

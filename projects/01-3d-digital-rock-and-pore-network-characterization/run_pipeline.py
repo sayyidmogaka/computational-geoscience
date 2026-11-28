@@ -1,4 +1,4 @@
-"""Project 01 — 3D digital rock image processing and pore-space characterisation.
+"""Project 01 - 3D digital rock image processing and pore-space characterisation.
 
     python projects/01-3d-digital-rock-and-pore-network-characterization/run_pipeline.py            # synthetic demo
     python projects/01-3d-digital-rock-and-pore-network-characterization/run_pipeline.py --raw FILE --shape 400 400 400 --voxel 3.0e-6

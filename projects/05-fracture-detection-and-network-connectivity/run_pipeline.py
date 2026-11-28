@@ -1,4 +1,4 @@
-"""Project 05 — Fracture detection and network connectivity analysis.
+"""Project 05 - Fracture detection and network connectivity analysis.
 
     python projects/05-fracture-detection-and-network-connectivity/run_pipeline.py              # synthetic core image
     python projects/05-fracture-detection-and-network-connectivity/run_pipeline.py --image core.jpg --px 0.1   # mm per pixel
@@ -9,7 +9,7 @@ A  image        : synthetic core slab with two joint sets (truth known)
 B  enhancement  : own Hessian valleyness vs. skimage Frangi / Sato
 C  traces       : skeleton -> branches -> length, orientation, aperture; Hough check
 D  topology     : I / Y / X nodes, connections per branch (Sanderson & Nixon 2015)
-E  intensities  : P10 (scanlines), P20, P21 — detected vs. truth
+E  intensities  : P10 (scanlines), P20, P21 - detected vs. truth
 F  connectivity : does the detected network span the sample?
 G  DFN study    : stick percolation threshold; effect of length distribution & orientation
 """

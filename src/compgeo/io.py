@@ -2,7 +2,7 @@
 
 Most public digital-rock datasets (e.g. Digital Rocks Portal) ship as raw
 binary volumes: no header, you must know shape, dtype and byte order from
-the dataset page.  Getting these wrong gives a "striped" or sheared image —
+the dataset page.  Getting these wrong gives a "striped" or sheared image -
 always look at a slice before doing anything else.
 """
 from __future__ import annotations
@@ -35,6 +35,6 @@ def load_tiff_stack(path_or_glob):
 
 
 def crop_centre(vol, size):
-    """Central cube — real scans have cylindrical field of view and edge artefacts."""
+    """Central cube - real scans have cylindrical field of view and edge artefacts."""
     s = [(n - size) // 2 for n in vol.shape]
     return vol[tuple(slice(a, a + size) for a in s)]

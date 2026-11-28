@@ -63,19 +63,11 @@ The default pipelines generate synthetic inputs without downloads. Each writes f
 
 ## Repository guide
 
-- `src/compgeo/` — shared numerical methods and library interfaces.
-- `tests/` — validation cases.
-- `projects/` — project plans, implemented pipelines and their outputs.
-- [DATA_SOURCES.md](DATA_SOURCES.md) — data provenance and candidate datasets.
-- [REFERENCES.md](REFERENCES.md) — general references; topic-specific references live with each project.
-
-## Author
-
-**Sayyid Nyangwara Mogaka**  
-Tutorial Fellow, Energy & Environmental Engineering, Mount Kenya University.  
-M.Sc. Applied Mathematics & Informatics, MEPhI; B.Sc. Petroleum Engineering, Gubkin.
-
-The digital-rock study connects to earlier work on geodesic tortuosity in porous media. Incorporating the thesis method and a complete thesis citation is planned.
+- `src/compgeo/` - shared numerical methods and library interfaces.
+- `tests/` - validation cases.
+- `projects/` - project plans, implemented pipelines and their outputs.
+- [DATA_SOURCES.md](DATA_SOURCES.md) - data provenance and candidate datasets.
+- [REFERENCES.md](REFERENCES.md) - general references; topic-specific references live with each project.
 
 ## Licence and citation
 
